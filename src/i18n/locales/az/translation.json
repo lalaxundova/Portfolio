@@ -1,0 +1,57 @@
+{
+    "Header": {
+        "home": "Ana Səhifə",
+        "about": "Haqqımda",
+        "projects": "Layihələr",
+        "education": "Təhsil",
+        "skills": "Biliklər",
+        "contact": "Əlaqə"
+    },
+    "Footer": {
+        "role": "Front-End Tərtibatçı Portfolioları · Lalə Axundova"
+    },
+    "About": {
+        "whoAmITitle": "MƏN KİMƏM",
+        "whoAmIDesc": "Xəzər Universitetində Riyaziyyat və İnformatika müəllimliyi ixtisası üzrə təhsil alıram, Front-End tərtibatı və müasir veb texnologiyalarına böyük həvəsim var.",
+        "whatIDoTitle": "NƏ EDİRƏM",
+        "whatIDoDesc": "React, JavaScript, SCSS və HTML/CSS istifadə edərək performans və vizual keyfiyyətə üstünlük verən müasir, responsiv veb saytlar və istifadəçi interfeysləri hazırlayıram.",
+        "whatToExpectTitle": "NƏ GÖZLƏNİLİR",
+        "whatToExpectDesc": "Təmiz kod strukturu, dizayn detallarına xüsusi diqqət və layihə tələblərinə uyğun dinamik həllər.",
+        "major": "Riyaziyyat və İnformatika müəllimliyi",
+        "verticalTitle": "HAQQIMDA"
+    },
+    "Contact": {
+        "title": "Birlikdə işləyək!",
+        "subtitle": "Gözəl və sadə layihələr dizayn edirəm. Hər şey bu qədər sadədir!",
+        "firstName": "Ad",
+        "lastName": "Soyad",
+        "email": "E-poçt ünvanı",
+        "phone": "Telefon nömrəsi",
+        "message": "Mesajınız",
+        "sendBtn": "Mesajı Göndər",
+        "phoneLabel": "Telefon",
+        "emailLabel": "E-poçt",
+        "addressLabel": "Ünvan",
+        "addressValue": "Bakı, Azərbaycan"
+    },
+    "Education": {
+        "subtitle": "TƏHSİL ARAYIŞI",
+        "title": "Təhsil və Sertifikatlar",
+        "description": "Fəaliyyətimin arxasında duran akademik və müstəqil öyrənmə yolu."
+    },
+    "Hero": {
+        "greeting": "Salam, mən Lalə Axundova",
+        "roleLine1": "Front-End",
+        "roleLine2": "Tərtibatçı",
+        "description": "React & TypeScript ilə miqyaslana bilən, responsiv veb tətbiqlər hazırlayıram. Məhsul tələblərini təmiz və istifadəçi dostu interfeyslərə çevirirəm.",
+        "viewProjects": "Layihələrə Bax"
+    },
+    "Projects": {
+        "title": "Son İşlərim",
+        "description": "Fikirləri təmiz, yaradıcı və istifadəçi dostu veb təcrübələrinə çevirirəm."
+    },
+    "Skills": {
+        "title": "Bilik və Bacarıqlarım",
+        "description": "Dizaynları həyata keçirmək üçün istifadə etdiyim əsas proqramlaşdırma dilləri, freymvorklar və alətlər."
+    }
+}

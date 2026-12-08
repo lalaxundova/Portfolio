@@ -1,0 +1,133 @@
+.hero {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #1a0404;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    padding-top: 100px;
+
+    .hero-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 1100px;
+        width: 100%;
+        gap: 40px;
+
+        @media (max-width: 900px) {
+            flex-direction: column;
+            text-align: center;
+        }
+    }
+
+    .hero-content {
+        flex: 1;
+        max-width: 580px;
+
+        .greeting {
+            color: #a8425c;
+            font-size: 22px;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 12px;
+        }
+
+        .title {
+            color: #a8425c;
+            font-size: 52px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 20px;
+
+            @media (max-width: 600px) {
+                font-size: 38px;
+            }
+        }
+
+        .description {
+            color: #a8425c;
+            font-size: 16px;
+            line-height: 1.6;
+            opacity: 0.9;
+            margin-bottom: 32px;
+        }
+
+        .hero-actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+
+            @media (max-width: 900px) {
+                justify-content: center;
+            }
+
+            .download-btn {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                padding: 12px 28px;
+                border: 1.5px solid #a8425c;
+                border-radius: 30px;
+                color: #a8425c;
+                text-decoration: none;
+                font-weight: 600;
+                font-size: 14px;
+                transition: 0.2s ease;
+
+                &:hover {
+                    background-color: #a8425c;
+                    color: #ffffff;
+                }
+            }
+
+            .social-links {
+                display: flex;
+                gap: 12px;
+
+                a {
+                    width: 42px;
+                    height: 42px;
+                    border: 1.5px solid #a8425c;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    color: #a8425c;
+                    text-decoration: none;
+                    font-size: 16px;
+                    transition: 0.2s ease;
+
+                    &:hover {
+                        background-color: #a8425c;
+                        color: #ffffff;
+                    }
+                }
+            }
+        }
+    }
+
+    .hero-image {
+        flex: 1;
+        display: flex;
+        justify-content: flex-end;
+
+        @media (max-width: 900px) {
+            justify-content: center;
+        }
+
+        img {
+            width: 360px;
+            height: 440px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 2px solid #a8425c;
+
+            @media (max-width: 600px) {
+                width: 280px;
+                height: 350px;
+            }
+        }
+    }
+}

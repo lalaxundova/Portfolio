@@ -1,0 +1,52 @@
+$bg-pink: #1a0404;
+$text-pink: #a8425c;
+$hover-pink: #ef174d;
+
+.custom-navbar {
+    background-color: $bg-pink;
+    border-bottom: 2px solid $text-pink;
+    font-family: system-ui, -apple-system, sans-serif;
+
+
+    .navbar-logo {
+        color: $text-pink;
+        font-weight: 700;
+        font-size: 20px;
+
+        &:hover {
+            color: $hover-pink;
+        }
+    }
+
+    .navbar-links {
+        gap: 15px;
+
+        a.nav-link {
+            color: $text-pink;
+            font-weight: 500;
+            font-size: 16px;
+            transition: color 0.2s ease;
+
+            &:hover {
+                color: $hover-pink;
+            }
+        }
+    }
+
+
+    .lang-switcher {
+        margin: 3px;
+        border: none;
+        border-radius: 2px;
+        background-color: #a8425c;
+        color: #1a0404;
+    }
+
+    .lang-switcher:hover {
+        background-color: #1a0404;
+        color: #ef174d;
+        transition: color 0.3s ease;
+
+    }
+
+}

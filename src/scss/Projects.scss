@@ -1,0 +1,68 @@
+.projects-section {
+    width: 100%;
+    padding: 50px;
+    background-color: #1a0404;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.projects-header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+
+    h2 {
+        color: #a8425c;
+        font-size: 36px;
+        font-weight: 800;
+        margin-bottom: 12px;
+    }
+
+    p {
+        color: #a8425c;
+        font-size: 15px;
+        line-height: 1.5;
+        opacity: 0.85;
+    }
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+    .projects-name{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #a8425c;
+        font-weight: 600;
+        padding: 5px;
+    }
+
+    @media (max-width: 768px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.project-card {
+    background-color: #fcf4f6;
+    border: 1.5px solid #eed0d7;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.img-placeholder {
+    width: 100%;
+    height: 280px;
+    background-color: #f2dbe0;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+}

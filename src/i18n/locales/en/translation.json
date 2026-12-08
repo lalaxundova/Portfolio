@@ -1,0 +1,57 @@
+{
+    "Header": {
+        "home": "Home",
+        "about": "About",
+        "projects": "Projects",
+        "education": "Education",
+        "skills": "Skills",
+        "contact": "Contact"
+    },
+    "Footer": {
+        "role": "Front-End Developer Portfolio · Lala Akhundova"
+    },
+    "About": {
+        "whoAmITitle": "WHO AM I",
+        "whoAmIDesc": "I am a student at Khazar University majoring in Mathematics and Computer Science Education, with a deep passion for Front-End development and modern web technologies.",
+        "whatIDoTitle": "WHAT I DO",
+        "whatIDoDesc": "I build modern, responsive web sites and user interfaces using React, JavaScript, SCSS, and HTML/CSS, focusing on performance and visual quality.",
+        "whatToExpectTitle": "WHAT TO EXPECT",
+        "whatToExpectDesc": "Clean code structure, precise attention to design details, and dynamic solutions tailored to project requirements.",
+        "major": "Math & CS Education",
+        "verticalTitle": "ABOUT ME"
+    },
+    "Contact": {
+        "title": "Let’s work together!",
+        "subtitle": "I design and code beautifully simple things and I love what I do. Just simple like that!",
+        "firstName": "First name",
+        "lastName": "Last name",
+        "email": "Email address",
+        "phone": "Phone number",
+        "message": "Message",
+        "sendBtn": "Send Message",
+        "phoneLabel": "Phone",
+        "emailLabel": "Email",
+        "addressLabel": "Address",
+        "addressValue": "Baku, Azerbaijan"
+    },
+    "Education": {
+        "subtitle": "BACKGROUND",
+        "title": "Education & Certifications",
+        "description": "The formal and self-directed learning behind my work."
+    },
+    "Hero": {
+        "greeting": "Hi, I'm Lala Akhundova",
+        "roleLine1": "Front-End",
+        "roleLine2": "Developer",
+        "description": "Building scalable, responsive web applications with React & TypeScript. Turning product requirements into clean, user-friendly interfaces.",
+        "viewProjects": "View Projects"
+    },
+    "Projects": {
+        "title": "My Recent Works",
+        "description": "Turning ideas into clean, creative, and user-friendly web experiences."
+    },
+    "Skills": {
+        "title": "My Skills",
+        "description": "Here are the core programming languages, frameworks, and tools I work with to bring designs to life."
+    }
+}
